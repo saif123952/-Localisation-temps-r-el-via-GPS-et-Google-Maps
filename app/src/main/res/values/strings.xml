@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">GeoTracker</string>
+    <string name="status_enabled">Source %s activée</string>
+    <string name="status_disabled">Source %s désactivée</string>
+    <string name="status_changed">Source %1$s : nouveau statut %2$s</string>
+    <string name="location_info">Coordonnées : Lat %1$s, Lon %2$s, Alt %3$s (Précision: %4$s m)</string>
+    <string name="title_activity_maps">Carte des positions</string>
+    <string name="google_maps_key" translatable="false">YOUR_KEY_HERE</string>
+</resources>
